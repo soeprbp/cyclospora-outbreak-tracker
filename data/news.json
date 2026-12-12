@@ -1,7 +1,17 @@
 {
   "errors": [],
-  "generated_at": "2026-12-10T04:14:03Z",
+  "generated_at": "2026-12-12T19:51:11Z",
   "items": [
+    {
+      "id": "the-washington-post-e398f7b2293a",
+      "kind": "major-media",
+      "published_at": "2026-12-12",
+      "publisher_url": "https://www.washingtonpost.com/",
+      "source": "The Washington Post",
+      "summary": "Recent Cyclospora coverage from The Washington Post. Open the article for the full report.",
+      "title": "Health officials found \u2018major\u2019 irregularities at plant linked to cyclospora outbreak",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWhYV01PejlxT25QMjBwZnZZeWtFbHdqVElJdEg1VVROajJKUTVQM3lBZ0cxV1pqcFZjN3RIeWFIUFhWTmVUT0VfQjg1cmJ6UllRQ1ZVYTRJa3ZUa0pUaVk1aWdYV0tIaktwazNZRFlJa1pYaGNpUTNlSzZHNjQzQlpPQTNYSWtXTUpMOWhrQ25mdW9iUTF4Y3R2VUVDSmZ3UDJzSW41WkRjcWVxSUZQdmJiSUFxbGIwUVJULW5ZZHFsbThG"
+    },
     {
       "id": "cdc-nndss",
       "kind": "official",
@@ -60,18 +70,8 @@
       "summary": "Recent Cyclospora coverage from USA Today. Open the article for the full report.",
       "title": "Taco Bell sales rebounding after cyclosporiasis outbreak",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWQ4cWVSbWpNWWhKd2Rfd2RzYXAzMzNlbDhUX1lHTTFpUllQZFprZmFOanNtam1fdjFqYjI2dGh4WVVUNF9VMFNhVHBwb05RT3lDdFJwbkFaZHM2VFZMeGNXODd5WWtUeW1JbHYzbG9xcDB5UFRsaVJBWk9YWnpIdGVOQUpIal9MWTFSemZpNE1wXzJzZUc5UElnRWZCWV9FdlBXRGRDYWlwMVRMSTBha05XSTNra0dzdnc"
-    },
-    {
-      "id": "the-washington-post-22ee7aae3f52",
-      "kind": "major-media",
-      "published_at": "2026-10-28",
-      "publisher_url": "https://www.washingtonpost.com/",
-      "source": "The Washington Post",
-      "summary": "Recent Cyclospora coverage from The Washington Post. Open the article for the full report.",
-      "title": "Health Brief: The FDA\u2019s blind spot on food safety",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbk91NXpjVGhDZjJyT1F6RmE2bkprYUdJZGlsSHlMcUE1TTl2cWdDT2hqb2k1MmZ5NDg0ZzlKeEJKWE1OUWtIQXI5RVhsOWpPT19BSzk2d0hsM25wTnJ1Nm0taVpXaDNDaktiRVRrdkx1ODFuWjd6a29IZm9MS2VveGppS25MdDMydXFmR19xSG95bHAzZUlhekRNZlNrZmp4VUd4UzYtUjNlWDg1enNFOTR3"
     }
   ],
-  "rejected_candidates": 42,
+  "rejected_candidates": 43,
   "schema_version": 1
 }
