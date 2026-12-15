@@ -1,16 +1,16 @@
 {
   "errors": [],
-  "generated_at": "2026-12-14T01:01:40Z",
+  "generated_at": "2026-12-15T12:44:36Z",
   "items": [
     {
-      "id": "the-washington-post-e398f7b2293a",
+      "id": "the-washington-post-7f2ddf338844",
       "kind": "major-media",
-      "published_at": "2026-12-12",
+      "published_at": "2026-12-15",
       "publisher_url": "https://www.washingtonpost.com/",
       "source": "The Washington Post",
       "summary": "Recent Cyclospora coverage from The Washington Post. Open the article for the full report.",
-      "title": "Health officials found \u2018major\u2019 irregularities at plant linked to cyclospora outbreak",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWhYV01PejlxT25QMjBwZnZZeWtFbHdqVElJdEg1VVROajJKUTVQM3lBZ0cxV1pqcFZjN3RIeWFIUFhWTmVUT0VfQjg1cmJ6UllRQ1ZVYTRJa3ZUa0pUaVk1aWdYV0tIaktwazNZRFlJa1pYaGNpUTNlSzZHNjQzQlpPQTNYSWtXTUpMOWhrQ25mdW9iUTF4Y3R2VUVDSmZ3UDJzSW41WkRjcWVxSUZQdmJiSUFxbGIwUVJULW5ZZHFsbThG"
+      "title": "Health Brief: Organ donation overhaul hits resistance",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0pPWXhpZFcyZDBMNmlxME5xQzRFa0FQTEhuQUhXSUZFSC02bUlFX1RrQVlHWTJsRC1OVDk4cFFwb283bFhydHlxWnlDQlNKQTg2VGlCTTJhSGtaaVpvTVFfdXM3VTA2dlE0dnRROTM0TVJtY2JjcVFuVjExa29GV2F3a0VuTE5uTnhfMndvQkVSQ1RubkpheE5BcnU3VlZxRkNJMHhfQ0xjMmdFTm84UTdVYmdjWjJoNGlCT1UxM2pRZw"
     },
     {
       "id": "centers-for-disease-control-and-prevention-cdc-gov-89569d85d25b",
@@ -82,6 +82,6 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWQ4cWVSbWpNWWhKd2Rfd2RzYXAzMzNlbDhUX1lHTTFpUllQZFprZmFOanNtam1fdjFqYjI2dGh4WVVUNF9VMFNhVHBwb05RT3lDdFJwbkFaZHM2VFZMeGNXODd5WWtUeW1JbHYzbG9xcDB5UFRsaVJBWk9YWnpIdGVOQUpIal9MWTFSemZpNE1wXzJzZUc5UElnRWZCWV9FdlBXRGRDYWlwMVRMSTBha05XSTNra0dzdnc"
     }
   ],
-  "rejected_candidates": 44,
+  "rejected_candidates": 49,
   "schema_version": 1
 }
