@@ -1,7 +1,17 @@
 {
   "errors": [],
-  "generated_at": "2026-12-17T00:12:47Z",
+  "generated_at": "2026-12-17T06:00:03Z",
   "items": [
+    {
+      "id": "cbs-news-90c76936b3d8",
+      "kind": "major-media",
+      "published_at": "2026-12-16",
+      "publisher_url": "https://www.cbsnews.com/",
+      "source": "CBS News",
+      "summary": "Recent Cyclospora coverage from CBS News. Open the article for the full report.",
+      "title": "A look back at the biggest health news of 2026",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX0NoV21ydHJoWVlTY3lQRzI0QjhEYWhsbEZxVTBMWU56UWRFVnd1ZTEydEViYUNIRWpROWJJUFJueFVuQkl6NXMtWVRfS2tVRUFIYi1Ub1FLR0phUGxPYnlwajV0Z2piYlVLZUNGM013dXBnMFpXY3NFNDdUTnYzMVpfSQ"
+    },
     {
       "id": "the-washington-post-7f2ddf338844",
       "kind": "major-media",
@@ -82,6 +92,6 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWQ4cWVSbWpNWWhKd2Rfd2RzYXAzMzNlbDhUX1lHTTFpUllQZFprZmFOanNtam1fdjFqYjI2dGh4WVVUNF9VMFNhVHBwb05RT3lDdFJwbkFaZHM2VFZMeGNXODd5WWtUeW1JbHYzbG9xcDB5UFRsaVJBWk9YWnpIdGVOQUpIal9MWTFSemZpNE1wXzJzZUc5UElnRWZCWV9FdlBXRGRDYWlwMVRMSTBha05XSTNra0dzdnc"
     }
   ],
-  "rejected_candidates": 53,
+  "rejected_candidates": 51,
   "schema_version": 1
 }
