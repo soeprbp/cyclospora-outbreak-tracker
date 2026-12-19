@@ -1,6 +1,6 @@
 {
   "errors": [],
-  "generated_at": "2026-12-17T06:00:03Z",
+  "generated_at": "2026-12-19T00:35:21Z",
   "items": [
     {
       "id": "cbs-news-90c76936b3d8",
@@ -60,38 +60,8 @@
       "summary": "Recent Cyclospora coverage from U.S. Food and Drug Administration (.gov). Open the article for the full report.",
       "title": "Investigations of Foodborne Illness Outbreaks",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZk9CZUFHZmRHM3p1V1VfczVQOGxOVU5VSjllbF9tSzFyZDZqVXpfOVdTMnNVZk9VZjRVTDlRN3pvbjZZTER0bG5CY2h0Q0F6SldIMDl0WXNmanBtSGthVjQxMU5NZHNibkNLMXBqRnVsOWk4andKSkdrWUM4eUYzaFVzdGI5OFFXRGE5NWJTTFJja2cxaEJaN3doZw"
-    },
-    {
-      "id": "ap-news-e6ccf551cd17",
-      "kind": "major-media",
-      "published_at": "2026-11-03",
-      "publisher_url": "https://apnews.com/",
-      "source": "AP News",
-      "summary": "Recent Cyclospora coverage from AP News. Open the article for the full report.",
-      "title": "Taco Bell sales recover in the US after summer cyclospora outbreak",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnA2aG5Ubjd4VldYNTlTSUZJcGNnU2psUnF0emw4alNiMUFTTEticEhFNnRaMmpESWdGaFVOT20wTFlPa2R6NFFkV0k4OWpzV3FSaVRPTUF0eGZnY2h6cFg0U3paNDExdmM1bnJESDY1d3Jka0VCcWJNQXprM0FuYW5Fbm9WNEM4eU5WWnF3akN0QnZrYndZemd3"
-    },
-    {
-      "id": "reuters-8fa64590e66c",
-      "kind": "major-media",
-      "published_at": "2026-11-03",
-      "publisher_url": "https://www.reuters.com/",
-      "source": "Reuters",
-      "summary": "Recent Cyclospora coverage from Reuters. Open the article for the full report.",
-      "title": "Food distributor Sysco says cyclosporiasis outbreak hit Q1 sales",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbTFGZlJpNEZOeExCOFRISlg0Yk55YTBaZk94N3czNUdVTjJqdzR1QlRpSDEtNzBFRDZOVGRSVWE0S1dtQldzMW5ESi1pRzJSd2YwczJXbDlXTXF3eDZjV3BlU0lyYUJUSDNmMmtjZHNSYlhFMV9TSzAtTnF2ZU5VbGFzcE44eHVzbFJHamNHSE1teHJhMzZ5R3o4Rlk4ODBZblFod3BlcmlMUDR4aG05RDNjYVJoRXBjRkU2aXlrei1QS3I5aUR0UVZWQ2p0WkdaWEE"
-    },
-    {
-      "id": "usa-today-cbfe1266731f",
-      "kind": "major-media",
-      "published_at": "2026-11-03",
-      "publisher_url": "https://www.usatoday.com/",
-      "source": "USA Today",
-      "summary": "Recent Cyclospora coverage from USA Today. Open the article for the full report.",
-      "title": "Taco Bell sales rebounding after cyclosporiasis outbreak",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWQ4cWVSbWpNWWhKd2Rfd2RzYXAzMzNlbDhUX1lHTTFpUllQZFprZmFOanNtam1fdjFqYjI2dGh4WVVUNF9VMFNhVHBwb05RT3lDdFJwbkFaZHM2VFZMeGNXODd5WWtUeW1JbHYzbG9xcDB5UFRsaVJBWk9YWnpIdGVOQUpIal9MWTFSemZpNE1wXzJzZUc5UElnRWZCWV9FdlBXRGRDYWlwMVRMSTBha05XSTNra0dzdnc"
     }
   ],
-  "rejected_candidates": 51,
+  "rejected_candidates": 53,
   "schema_version": 1
 }
